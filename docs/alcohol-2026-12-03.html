@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Alcohol Addiction Research &middot; 酒癮研究文獻日報 &middot; 2026年12月3日</title>
+<meta name="description" content="2026年12月3日 酒癮研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .news-card.featured:hover { border-color: var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 100px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .clinic-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  .clinic-link { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); }
+  .clinic-link:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .clinic-icon { font-size: 28px; flex-shrink: 0; }
+  .clinic-name { font-size: 15px; font-weight: 700; color: var(--text); flex: 1; }
+  .clinic-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .clinic-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  .links-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 70px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🍷</div>
+    <div class="header-text">
+      <h1>Alcohol Addiction Research &middot; 酒癮研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月3日</span>
+        <span class="badge badge-count">📊 33 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻聚焦於 AUD 臨床管理新進展、藥物治療實證、以及跨領域健康影響（如心腦腸軸、代謝與炎症）。其中「Cyclobenzaprine 實際減少飲酒」與「ATRA 治療酒石性肝炎」為臨床潛力最高，政策與政策相關研究亦增多。</p>
+  </div>
+
+  <div class='section'><div class='section-title'><span class='section-icon'>⭐</span>今日精選 TOP Picks</div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#1</span>
+            <span class="emoji-icon">💊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption</h3>
+          <p class="journal-source">Alcohol, clinical &amp; experimental research &middot; Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption</p>
+          <p>在 VA 紀錄中，塞克來嗪（Cyclobenzaprine）顯著降低飲酒量，尤其對有 AUD 或濾飲危險者效果更佳，與酒石鹼的效果無顯著差異，提供一種潛在的非專科藥物選項。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">使用 VA 系統的成年飲酒患者，其中包含當前 AUD 及基線有害飲酒者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">塞克來嗪使用</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未暴露組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">AUDIT-C 分數變化（飲酒量指標）</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">AUD</span><span class="tag">實證醫學</span><span class="tag">off-label use</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122538/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#2</span>
+            <span class="emoji-icon">🧬</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>All-Trans Retinoic Acid (ATRA) Attenuates Alcoholic Steatohepatitis (ASH) via reprogramming hepatic lipid metabolism in male mice</h3>
+          <p class="journal-source">Biochemical and biophysical research communications &middot; All-Trans Retinoic Acid (ATRA) Attenuates Alcoholic Steatohepatitis (ASH) via reprogramming hepatic lipid metabolism in male mice</p>
+          <p>ATRA 透過調控肝臟脂肪代謝與自噬，顯著緩解酒石性肝炎，提供一條非傳統之藥物重新定位路徑。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">酒石性肝炎（ASH）小鼠模型</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">ATRA 口服給藥</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">對照組（無 ATRA）</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">肝醣原、ALT/AST 水平、組織學 steatosis 減少</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">藥物重新定位</span><span class="tag">代謝</span><span class="tag">自噬</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43044324/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#3</span>
+            <span class="emoji-icon">📋</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Pharmacotherapy for Alcohol Use Disorder: Current Evidence and Clinical Perspectives</h3>
+          <p class="journal-source">CNS drugs &middot; Pharmacotherapy for Alcohol Use Disorder: Current Evidence and Clinical Perspectives</p>
+          <p>結構化審稿總結 AUD 目前的藥物證據，重申安卡溴嗪與口服娜曲宗為一線選項，並點出新興藥物（如 GLP-1、碳酸鹽）的潛力與限制。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">AUD 成人患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">AUD 藥物治療（acamprosate, naltrexone, nalmefene, baclofen, gabapentin, topiramate 等）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">安慰劑或傳統治療</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">戒斷維持、重飲減少、安全性、併合症處理</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">循證醫學</span><span class="tag">一線藥物</span><span class="tag">臨床指引</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43102751/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#4</span>
+            <span class="emoji-icon">❤️</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Alcohol and cardiovascular healthspan: reappraising the evidence</h3>
+          <p class="journal-source">Progress in cardiovascular diseases &middot; Alcohol and cardiovascular healthspan: reappraising the evidence</p>
+          <p>重新評估酒精與心血管健康跨壽年的關係，指出低適度飲酒之 presumed benefit 可能因選擇偏差而非因果，重強重飲與暴飲之傷害。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成年一般人群</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">不同酒精攝取模式（低適度、重飲、暴飲）</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text"> lifetime abstainers 或不同飲酒群組</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">心血管健康跨壽年、疾病發生風險</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">流行病學</span><span class="tag">心血管健康</span><span class="tag">政策與公共衛生</span><span class="tag">風險評估</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43103552/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#5</span>
+            <span class="emoji-icon">🔍</span>
+            <span class="utility-low">低實用性</span>
+          </div>
+          <h3>Screening Performance of an Adapted CAGE Questionnaire for Problematic Internet Use: Cross-Sectional Study With Human-Led and AI-Assisted Analytical Replication</h3>
+          <p class="journal-source">Journal of medical Internet research &middot; Screening Performance of an Adapted CAGE Questionnaire for Problematic Internet Use: Cross-Sectional Study With Human-Led and AI-Assisted Analytical Replication</p>
+          <p>改編自 CAGE 的問卷在 PIU 探渋中表現一致（AUC 0.79），可作為快速篩查工具，並證實人類與 AI 統計分析結果可重現。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">工業公司員工（n=355）</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">改編 CAGE 問卷</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">PIUQ 標準評估</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">敏感度、特異度、AUC</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">篩檢與評估</span><span class="tag">CAGE</span><span class="tag">AI</span><span class="tag">數位健康</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43118368/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#6</span>
+            <span class="emoji-icon">💊</span>
+            <span class="utility-high">高實用性</span>
+          </div>
+          <h3>Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption (duplicate entry? see rank 1)</h3>
+          <p class="journal-source">Alcohol, clinical &amp; experimental research &middot; Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption</p>
+          <p>同上，重申塞克來嗪在真實世界中之有效性與安全性。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">VA 系統飲酒患者</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">塞克來嗪</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">未暴露</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">AUDIT-C 變化</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">AUD</span><span class="tag">實證</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122538/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#7</span>
+            <span class="emoji-icon">🏥</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Gamma-Glutamyl-Transferase Is Inversely Associated With Mortality in Patients With Cirrhosis and Active Alcohol Consumption</h3>
+          <p class="journal-source">Liver international &middot; Gamma-Glutamyl-Transferase Is Inversely Associated With Mortality in Patients With Cirrhosis and Active Alcohol Consumption</p>
+          <p>低 GGT 值在酒精繼續飲用之肝硬化患者中與較高 90 天、1 年死亡風險相關，提示 GGT 作為風險分層標記物。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">酒精相關肝硬化患者有持續飲用</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">GGT 高低分層</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">14/30/90/1 年死亡率</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">生物標記物</span><span class="tag">預後</span><span class="tag">AUD</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43059215/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div>
+        <div class="news-card featured">
+          <div class="card-header">
+            <span class="rank-badge">#8</span>
+            <span class="emoji-icon">🧠</span>
+            <span class="utility-mid">中實用性</span>
+          </div>
+          <h3>Who is appropriate for methylenedioxymethamphetamine-assisted psychotherapy? A study of suitability and preparation for methylenedioxymethamphetamine-assisted psychotherapy in individuals with post-traumatic stress disorder and comorbid alcohol use disorder</h3>
+          <p class="journal-source">The Australian and New Zealand journal of psychiatry &middot; Who is appropriate for methylenedioxymethamphetamine-assisted psychotherapy? A study of suitability and preparation for methylenedioxymethamphetamine-assisted psychotherapy in individuals with post-traumatic stress disorder and comorbid alcohol use disorder</p>
+          <p>探討 MDMA輔助治療在共病 PTSD+AUD 群體中的風險評估與準備工作，發現 cardiovascular 風險是主要排除項目，臨床最佳化對安全至關重要。</p>
+          
+            <div class="pico-grid">
+              <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">PTSD 合併 AUD 成人</span></div>
+              <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">MDMA 輔助心理治療</span></div>
+              <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">標準評估與準備</span></div>
+              <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">入選資格、不良事件、臨床最佳化</span></div>
+            </div>
+          <div class="card-footer">
+            <span class="tag">心理治療</span><span class="tag">共病</span><span class="tag">PTSD</span><span class="tag">MDMA</span><span class="tag">臨床試驗</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43109678/" target="_blank" rel="noopener noreferrer">閱讀原文 →</a>
+          </div>
+        </div></div>
+  <div class='section'><div class='section-title'><span class='section-icon'>📚</span>其他值得關注的文獻</div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🫀</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Association between alcohol use disorder and in-hospital outcomes among patients with stress cardiomyopathy.</h3>
+          <p class="journal-source">Future cardiology</p>
+          <p>AUD 與應激型心肌病住院預後相關：住院時程延長 15%，但死亡風險降低 27%，提示需謹慎解讀其生理機制與臨床意義。</p>
+          <div class="card-footer">
+            <span class="tag">酒精使用疾患</span><span class="tag">心臟病</span><span class="tag">住院預後</span><span class="tag">流行病學</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43127723/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛡️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Patient-Centered Navigation to Improve HIV Prevention and Treatment Linkage Among Criminal Legal-Involved People Who Use Drugs: Pilot Findings From the STOP HIV Trial.</h3>
+          <p class="journal-source">Clinical infectious diseases</p>
+          <p>刑法系統內使用藥物（含酒精）人群的導航介入，顯示可提升 SUD 治療 uptake，但 PrEP 啟動在月 3 前未達顯著差異。</p>
+          <div class="card-footer">
+            <span class="tag">社會決定因素</span><span class="tag">共病</span><span class="tag">HIV</span><span class="tag">導航</span><span class="tag">刑務系統</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43126811/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🏥</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Association Between Reasons for Hospitalization and Alcohol Use Disorder Care Delivery.</h3>
+          <p class="journal-source">Journal of general internal medicine</p>
+          <p>住院原因決定 AUD 相關照護強度：酒精歸因住院 SBIRT、MAUD、成癮專科諮詢率皆較低，潛在酒精歸因病傷組別處理較差。</p>
+          <div class="card-footer">
+            <span class="tag">酒精使用疾患</span><span class="tag">醫療資源分配</span><span class="tag">SBIRT</span><span class="tag">住院照護</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43123475/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption.</h3>
+          <p class="journal-source">Alcohol, clinical &amp; experimental research</p>
+          <p>塞克來嗪在真實世界 VA 群組中顯著降低 AUDIT-C 分數，特別是有 AUD 或基線有害飲酒者，提供非傳統藥物治療證據。</p>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">AUD</span><span class="tag">實證</span><span class="tag">off-label</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122538/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Deep Proteomic Profiling of Human Stem Cell-Derived Microglia: Insights Into Inflammatory and Alcohol-Induced Reactivity.</h3>
+          <p class="journal-source">Alcohol, clinical &amp; experimental research</p>
+          <p>人類幹細胞源性微膠質酒精誘發蛋白變化，證實 phagocytosis 為酒精處理下關鍵生物學過程，提供神經科學研究新視角。</p>
+          <div class="card-footer">
+            <span class="tag">神經科學</span><span class="tag">腦影像</span><span class="tag">炎症</span><span class="tag">微膠質</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43120249/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📜</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Stricter Blood Alcohol Concentration Limit Laws for Driving are Related to Less Heavy Drinking in the United States.</h3>
+          <p class="journal-source">American journal of preventive medicine</p>
+          <p>更嚴格之血酒精濃度法規與每 capita 酒精消費量、重飲天數顯著負相關，支持提高法定上限以減少重飲。</p>
+          <div class="card-footer">
+            <span class="tag">政策與公共衛生</span><span class="tag">流行病學</span><span class="tag">法規</span><span class="tag">預防</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43110178/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📝</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Timing the first-step inventory and emotional recovery reminders in severe alcohol use disorder: a case report.</h3>
+          <p class="journal-source">Journal of addictive diseases</p>
+          <p>AUD 嚴重病例中提醒介入之時機變數大，強調個體化與臨床適應性的重要性，而非單一最佳時機。</p>
+          <div class="card-footer">
+            <span class="tag">心理治療</span><span class="tag">復發與渴求</span><span class="tag">案例報告</span><span class="tag">動機式訪談</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122724/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🎗️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Polyuse of cannabis, other substances, and symptom management medications in a representative sample of U.S. adults with cancer, 2021-2024.</h3>
+          <p class="journal-source">Journal of cancer survivorship</p>
+          <p>癌症患者多物質使用高發，包括酒精（透過 binge drinking 風險），提示需在癌症 survivorship 中整合酒精評估。</p>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">癌症 survivorship</span><span class="tag">物質使用</span><span class="tag">藥物相互作用</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43123463/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">⚖️</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Supreme Court impacts on drug and alcohol misuse post-COVID.</h3>
+          <p class="journal-source">The American journal of drug and alcohol abuse</p>
+          <p>最高法院決斷如何重塑藥物與酒精管治法律與政策，影響聯邦與州層面之應對策略，屬宏觀政策層面分析。</p>
+          <div class="card-footer">
+            <span class="tag">政策與公共衛生</span><span class="tag">法律</span><span class="tag">COVID-19</span><span class="tag">監管</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43125526/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🧬</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>FKBP51 inhibition promotes alcohol-memory persistence in female mice in a conditioned place preference model.</h3>
+          <p class="journal-source">Journal of psychopharmacology</p>
+          <p>雌性小鼠 FKBP51 抑制增強酒精記憶持久性，揭示性別特異性分子機制，提供新的治療靶點概念。</p>
+          <div class="card-footer">
+            <span class="tag">神經科學</span><span class="tag">腦機制</span><span class="tag">復發</span><span class="tag">動物模型</span><span class="tag">性別差異</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43116777/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">💊</span>
+            <span class="utility-low utility-sm">N/A</span>
+          </div>
+          <h3>Real-World Assessment of Cyclobenzaprine&#39;s Effects on Alcohol Consumption (duplicate entry? see rank 5)</h3>
+          <p class="journal-source">Alcohol, clinical &amp; experimental research</p>
+          <p>重複條目，略過。</p>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">AUD</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43122538/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔑</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Access and Barriers to Use.</h3>
+          <p class="journal-source">Psychiatric services</p>
+          <p>摘要缺失，涉及 AUD 使用權限與障礙之一般探討，作為文獻庫補充。</p>
+          <div class="card-footer">
+            <span class="tag">政策與公共衛生</span><span class="tag">獲取障礙</span><span class="tag">共病</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43114087/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">� conventions</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Alcohol Use, Support Preferences, and Historical Context Among Punjabi-Sikh Americans: Protocol for a Formative Multiphase Mixed Methods Study.</h3>
+          <p class="journal-source">JMIR research protocols</p>
+          <p>文化適性 AUD 研究協議，探討 Punjabi-Sikh 族群飲酒模式、 stigma 與支援需求，為邊緣族群研究提供藍圖。</p>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">文化適性</span><span class="tag">少數族群</span><span class="tag">動機式訪談</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43113536/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🏥</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Comprehensive Approaches to Screening, Diagnosing, and Managing Substance Use Disorder: A Dual Perspective on Inpatient and Outpatient Care.</h3>
+          <p class="journal-source">Pediatrics in review</p>
+          <p>青少年物質使用照護之實踐缺陷與改進方向，點出篩檢、轉診、藥物（如 naltrexone）使用不足之問題。</p>
+          <div class="card-footer">
+            <span class="tag">篩檢與評估</span><span class="tag">青少年</span><span class="tag">系統性改進</span><span class="tag">SBIRT</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43112931/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔍</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Screening Performance of an Adapted CAGE Questionnaire for Problematic Internet Use: Cross-Sectional Study With Human-Led and AI-Assisted Analytical Replication.</h3>
+          <p class="journal-source">Journal of medical Internet research</p>
+          <p>改編 CAGE 在 PIU 中探渋效能一致，AUC 0.79，提供跨領域篩查範例。</p>
+          <div class="card-footer">
+            <span class="tag">篩檢與評估</span><span class="tag">CAGE</span><span class="tag">AI</span><span class="tag">數位健康</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43118368/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">😔</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Exclusive Vaping and Multimodal Cannabis Use Are Associated With Greater Depressive and Anxiety Symptom Severity Than Exclusive Smoking Among U.S. College Students.</h3>
+          <p class="journal-source">Journal of studies on alcohol and drugs</p>
+          <p>大麻使用模式（電子煙、多模式）與抑鬱焦慮症狀相關，間接提示 AUD 病患共病情境下之情緒監控需求。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症</span><span class="tag">焦慮症</span><span class="tag">大麻</span><span class="tag">共病</span><span class="tag">大學生</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43117717/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">⚖️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Same Use, More Harm: Reconciling Social Anxiety&#39;s Weak Links to Alcohol Consumption With Stronger Links to Impairment.</h3>
+          <p class="journal-source">Drug and alcohol review</p>
+          <p>社交焦慮與酒精消費量關聯弱，但傷害關聯強，提議以傷害而非消費量作為評估焦點。</p>
+          <div class="card-footer">
+            <span class="tag">憂鬱症</span><span class="tag">焦慮症</span><span class="tag">社交焦慮</span><span class="tag">減害</span><span class="tag">評估</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43096188/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📉</span>
+            <span class="utility-high utility-sm">高</span>
+          </div>
+          <h3>Alcohol abstinence and liver stiffness by vibration-controlled transient elastography: A systematic review and meta-analysis.</h3>
+          <p class="journal-source">Hepatology communications</p>
+          <p>酒精戒斷後肝臟硬度快速下降（7 天即有變化），證實 VCTE 可作為戒斷效果之早期監測工具。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">戒斷</span><span class="tag">VCTE</span><span class="tag">meta-analysis</span><span class="tag">循證</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43056600/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🛡️</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Immunosuppressive monocytes promote infection in patients with alcohol-associated hepatitis.</h3>
+          <p class="journal-source">Hepatology communications</p>
+          <p>AH 中 CXCR5+CCR4+ 巨噬細胞免疫抑制，預測感染風險與壽生存，提供新的生物標記與治療靶點。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">免疫</span><span class="tag">感染風險</span><span class="tag">生物標記物</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43056597/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🥗</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Alcohol impairs liver adaptation to high-cholesterol diet, leading to advanced disease development.</h3>
+          <p class="journal-source">Hepatology communications</p>
+          <p>酒精阻礙肝臟對高膽固飲食之適應，透過降低膽固醇代謝與 HDL 生成加劇肝損傷，提供代謝病理新見解。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">代謝</span><span class="tag">飲食互動</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43056592/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🍊</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Wampee (Clausena lansium (Lour.) Skeels) phenolic extract ameliorates alcoholic liver injury in mice: Association with gut microbiota alterations.</h3>
+          <p class="journal-source">Food research international</p>
+          <p>櫚皮酚提取物透過調整腸道菌群（SCFA 產生）緩解酒精肝損傷，提供營養與功能性食物之研究方向。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">腸道菌相</span><span class="tag">營養</span><span class="tag">功能性食物</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43051795/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">📋</span>
+            <span class="utility-low utility-sm">N/A</span>
+          </div>
+          <h3>Pharmacotherapy for Alcohol Use Disorder: Current Evidence and Clinical Perspectives (duplicate entry? see rank 3)</h3>
+          <p class="journal-source">CNS drugs</p>
+          <p>重複條目，略過。</p>
+          <div class="card-footer">
+            <span class="tag">藥物治療</span><span class="tag">循證</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43102751/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">👶</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Changing characteristics, treatment patterns, and risk among children and young people with a first recorded common mental disorder symptom or diagnosis in primary care in England (2001-23): a retrospective, population-based cohort study.</h3>
+          <p class="journal-source">The lancet. Psychiatry</p>
+          <p>兒童青少年常見心理障礙診斷趨勢，其中 alcohol misuse 為其中之一，提示初級照護中 AUD 之早期識別與管理需求。</p>
+          <div class="card-footer">
+            <span class="tag">青少年</span><span class="tag">流行病學</span><span class="tag">共病</span><span class="tag">初級照護</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43051191/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🌿</span>
+            <span class="utility-low utility-sm">低</span>
+          </div>
+          <h3>Beta-Amyrin, an active compound of Bryophyllum pinnatum, alleviates alcoholic liver disease by regulating AKT1 expression and enhancing antioxidant defense.</h3>
+          <p class="journal-source">European journal of pharmacology</p>
+          <p>β-Amyrin 透過 AKT1 通路與抗氧化 defence 緩解酒精性肝病，提供天然化合物治療新選項。</p>
+          <div class="card-footer">
+            <span class="tag">肝臟疾病</span><span class="tag">天然化合物</span><span class="tag">抗氧化</span><span class="tag">分子機制</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43009039/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="card-header-row">
+            <span class="emoji-sm">🔄</span>
+            <span class="utility-mid utility-sm">中</span>
+          </div>
+          <h3>Integrating research data and electronic health records to examine medical and treatment outcomes in co-occurring bipolar and alcohol use disorder.</h3>
+          <p class="journal-source">Psychiatry research</p>
+          <p>雙相情感併合 AUD 之治療模式與醫療資源使用，揭示藥物使用差距與危機服務過度使用之問題。</p>
+          <div class="card-footer">
+            <span class="tag">共病</span><span class="tag">雙相情感障礙</span><span class="tag">EHR</span><span class="tag">治療間隙</span>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/43003021/" target="_blank" rel="noopener noreferrer">PubMed →</a>
+          </div>
+        </div></div>
+  <div class='topic-section section'><div class='section-title'><span class='section-icon'>📊</span>主題分佈</div>
+            <div class="topic-row">
+              <span class="topic-name">酒精使用疾患</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+              <span class="topic-count">12</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">肝臟疾病</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:83%"></div></div>
+              <span class="topic-count">10</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">藥物治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+              <span class="topic-count">8</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經科學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:42%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">流行行</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:42%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">政策與公共衛生</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:42%"></div></div>
+              <span class="topic-count">5</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">共病症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+              <span class="topic-count">4</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">篩檢與評估</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">腸道菌相</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">憂鬱症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">焦慮症</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">心理治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+              <span class="topic-count">3</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">復發與渴求</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">基因學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:17%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">表觀遺傳學</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:17%"></div></div>
+              <span class="topic-count">2</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">青少年</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">女性與孕期</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">正念</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">減害策略</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">系統性回顧</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">動機式訪談</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">認知行為治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">GLP-1</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">神經發炎</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">家庭治療</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div>
+            <div class="topic-row">
+              <span class="topic-name">PTSD</span>
+              <div class="topic-bar-bg"><div class="topic-bar" style="width:8%"></div></div>
+              <span class="topic-count">1</span>
+            </div></div>
+  <div class='keywords-section section'><div class='section-title'><span class='section-icon'>🏷️</span>關鍵字</div><div class='keywords'><span class="keyword">Alcohol Use Disorder</span><span class="keyword">AUD</span><span class="keyword">pharmacotherapy</span><span class="keyword">liver disease</span><span class="keyword">clinical guidelines</span><span class="keyword">real-world evidence</span><span class="keyword">neuroinflammation</span><span class="keyword">gut-liver axis</span><span class="keyword">policy</span></div></div>
+
+  <div class="links-grid">
+    <a href="https://www.leepsyclinic.com/" class="clinic-link" target="_blank" rel="noopener noreferrer">
+      <span class="clinic-icon">🏥</span>
+      <div>
+        <div class="clinic-name">李政洋身心診所首頁</div>
+        <div class="clinic-desc">www.leepsyclinic.com</div>
+      </div>
+      <span class="clinic-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="clinic-link" target="_blank" rel="noopener noreferrer">
+      <span class="clinic-icon">📬</span>
+      <div>
+        <div class="clinic-name">訂閱電子報</div>
+        <div class="clinic-desc">blog.leepsyclinic.com</div>
+      </div>
+      <span class="clinic-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="clinic-link" target="_blank" rel="noopener noreferrer">
+      <span class="clinic-icon">☕</span>
+      <div>
+        <div class="clinic-name">Buy Me a Coffee</div>
+        <div class="clinic-desc">buymeacoffee.com/CYlee</div>
+      </div>
+      <span class="clinic-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/alcohol-addiction">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
